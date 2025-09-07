@@ -1,7 +1,6 @@
 
 // 1: nodeJs HTTP version
 
-
 // const http = require('http');
 // const url = require('url');
 // const port = process.env.PORT || 3000;
@@ -22,7 +21,6 @@
 // }
 
 // function respondEcho(req, res) {
-//   // basic way to read query
 //   const urlObj = new URL(req.url, `http://${req.headers.host}`);
 //   const input = urlObj.searchParams.get('input') || '';
 //   res.setHeader('Content-Type', 'application/json');
